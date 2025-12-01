@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg, #0b0c1a, #001a44);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    background:rgba(0,26,77,0.8);
+    color:white;
+    padding:50px;
+    text-align:center;
+    transition:.3s;
+}
+header:hover{
+    background:rgba(0,51,102,0.8);
+}
+
+nav{
+    background:rgba(0,17,51,0.8);
+    text-align:center;
+    padding:10px;
+}
+.nav-button{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    padding:8px 15px;
+    display:inline-block;
+    border:2px solid #66ccff;
+    border-radius:5px;
+    background:rgba(102,204,255,0.1);
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+.nav-button:hover{
+    background:rgba(102,204,255,0.3);
+    transform:scale(1.1);
+    box-shadow:0 0 15px rgba(102,204,255,0.7);
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    background:rgba(0,27,102,0.6);
+    border-radius:10px;
+    margin-bottom:20px;
+    position:relative;
+    z-index:1;
+}
+
+#picwindow{
+    width:250px;
+    height:250px;
+    border:5px solid #3399ff;
+    margin:auto;
+    margin-bottom:20px;
+    overflow:hidden;
+    border-radius:10px;
+    transition:.3s;
+}
+#picwindow img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+#picwindow:hover{
+    transform:scale(1.05);
+    border-color:#66ccff;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:rgba(0,32,77,0.7);
+    padding:20px;
+    border-radius:5px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.4);
+    transition:.3s;
+}
+.project:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 15px rgba(0,0,0,0.6);
+}
+
+.skills span{
+    background:rgba(0,51,102,0.6);
+    padding:7px 10px;
+    margin:4px;
+    display:inline-block;
+    border-radius:5px;
+    transition:.3s;
+    border:1px solid #66ccff;
+}
+.skills span:hover{
+    background:#3399ff;
+    color:white;
+    transform:scale(1.1);
+}
+
+footer{
+    background:rgba(0,26,77,0.8);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    transition:.3s;
+}
+footer:hover{
+    background:rgba(0,51,102,0.8);
+}
+
+#particles-js{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:0;
+}
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<h1>John Eric Jordan</h1>
+<h2>Welcome to my portfolio</h2>
+</header>
+
+<nav>
+<a href="#about" class="nav-button">About</a>
+<a href="#skills" class="nav-button">Skills</a>
+<a href="#achievements" class="nav-button">Achievements</a>
+<a href="#contact" class="nav-button">Contact</a>
+</nav>
+
+<section id="about">
+<div id="picwindow">
+    <img src="Unknown-8.jpg">
+</div>
+<h2>About Me</h2>
+<p>An aspiring IT professional with a passion for technology and problem-solving. I enjoy developing solutions that make systems more efficient and user-friendly. I have experience in front end programming and web development and I am always eager to learn new technologies and improve my skills. My goal is to create practical and innovative IT solutions that help people and organizations work smarter.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Java</span>
+</div>
+</section>
+
+<section id="achievements">
+<h2>Achievements</h2>
+<p>With Honors: Elementary(2010-2014)</p>
+<p>Quiz Bee Competition Winner(2020)</p>
+<p>Java Coding Competition: 3rd Runner Up(2020)</p>
+<p>C# Coding Festival(2021)</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Phone No.: 0956 892 8210</p>
+<p>Email: john.jordan.coi@pcu.edu.ph</p>
+<p>Java Coding Competition: 3rd Runner Up(2020)</p>
+<p>C# Coding Festival(2021)</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": {"value":100,"density":{"enable":true,"value_area":800}},
+    "color": {"value":["#66ccff","#3399ff","#99ffff","#aaddff"]},
+    "shape": {"type":"circle"},
+    "opacity":{"value":0.7,"random":true},
+    "size":{"value":4,"random":true},
+    "line_linked":{"enable":false},
+    "move":{"enable":true,"speed":1.5,"direction":"none","random":true,"straight":false,"out_mode":"out"}
+  },
+  "interactivity": {
+    "events": {
+      "onhover":{"enable":true,"mode":"repulse"},
+      "onclick":{"enable":true,"mode":"push"}
+    }
+  },
+  "retina_detect":true
+});
+</script>
+
+</body>
+</html>
